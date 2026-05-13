@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>味研 — 拉麵連鎖</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700;900&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Noto Sans TC',sans-serif; background:#1a0d0d; color:#fff; overflow-x:hidden; }
+  .hero { position:relative; height:100vh; min-height:700px; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+  .hero-bg { position:absolute; inset:0; background: url('https://source.unsplash.com/featured/1920x1080/?ramen,japanese-noodles,ramen-shop') center/cover no-repeat; filter:brightness(0.33); z-index:1; }
+  .hero-overlay { position:absolute; inset:0; background: linear-gradient(180deg, rgba(26,13,13,0.3) 0%, rgba(26,13,13,0.92) 100%); z-index:2; }
+  .hero-content { position:relative; z-index:3; text-align:center; padding:0 20px; }
+  .brand-en { font-family:'Noto Serif TC',serif; font-size:1.1rem; letter-spacing:0.4em; color:#c41e3a; text-transform:uppercase; margin-bottom:16px; }
+  .brand-zh { font-size:clamp(3.5rem,8vw,7rem); font-weight:900; letter-spacing:0.08em; line-height:1.1; }
+  .brand-zh span { color:#c41e3a; }
+  .brand-sub { font-size:1.15rem; color:rgba(255,255,255,0.7); margin-top:20px; letter-spacing:0.3em; font-weight:300; }
+  .btn { display:inline-block; margin-top:40px; padding:16px 48px; border:1.5px solid #c41e3a; color:#c41e3a; text-decoration:none; font-size:0.95rem; letter-spacing:0.25em; transition:all 0.35s; font-weight:500; }
+  .btn:hover { background:#c41e3a; color:#fff; }
+  section { padding:100px 20px; max-width:1200px; margin:0 auto; }
+  .section-tag { color:#c41e3a; font-size:0.85rem; letter-spacing:0.35em; margin-bottom:12px; font-weight:500; }
+  .section-title { font-family:'Noto Serif TC',serif; font-size:clamp(2rem,4vw,3rem); font-weight:700; margin-bottom:24px; line-height:1.3; }
+  .section-desc { color:rgba(255,255,255,0.65); line-height:2; font-size:1.05rem; max-width:680px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; margin-top:60px; }
+  .card { background:#1f1212; border:1px solid rgba(196,30,58,0.12); padding:40px 30px; transition:all 0.35s; }
+  .card:hover { border-color:#c41e3a; transform:translateY(-4px); }
+  .card-icon { font-size:2.5rem; margin-bottom:20px; }
+  .card h3 { font-family:'Noto Serif TC',serif; font-size:1.35rem; margin-bottom:12px; color:#c41e3a; }
+  .card p { color:rgba(255,255,255,0.55); line-height:1.8; font-size:0.95rem; }
+  .locations { margin-top:60px; }
+  .locations h3 { font-family:'Noto Serif TC',serif; font-size:1.35rem; color:#c41e3a; margin-bottom:24px; }
+  .location-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+  .location-item { padding:20px; background:#1f1212; border-left:3px solid #c41e3a; }
+  .location-item strong { display:block; font-size:1.05rem; margin-bottom:4px; }
+  .location-item span { color:rgba(255,255,255,0.45); font-size:0.85rem; }
+  .gallery { display:grid; grid-template-columns:repeat(3,1fr); gap:4px; margin-top:60px; }
+  .gallery img { width:100%; height:280px; object-fit:cover; transition:all 0.4s; filter:brightness(0.7); }
+  .gallery img:hover { filter:brightness(1); transform:scale(1.02); }
+  footer { text-align:center; padding:60px 20px; border-top:1px solid rgba(196,30,58,0.1); margin-top:60px; }
+  footer p { color:rgba(255,255,255,0.3); font-size:0.85rem; letter-spacing:0.15em; }
+  @media (max-width:768px) { .gallery { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="brand-en">AJIKEN</p>
+    <h1 class="brand-zh">味<span>研</span></h1>
+    <p class="brand-sub">— 日式拉麵 · 連鎖品牌 —</p>
+    <a href="#about" class="btn">查看菜單</a>
+  </div>
+</header>
+<section id="about">
+  <p class="section-tag">OUR MISSION</p>
+  <h2 class="section-title">一碗入魂、全國展開</h2>
+  <p class="section-desc">味研自昭和年間傳承的豚骨湯頭為核心，歷經72小時熬煮，湯色乳白濃厚。全台12間分店，從台北到高雄，將道地日式拉麵的熱情與堅持，送到每一位顧客面前。</p>
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🍜</div>
+      <h3>72小時豚骨</h3>
+      <p>精選豬大腿骨與背骨，強火熬煮72小時，釋放骨髓精華與膠質。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🌶️</div>
+      <h3>自家製辣醬</h3>
+      <p>以辣椒紅為靈感的特製辣味噌，辛香不燥，為濃厚湯底增添層次。</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🏪</div>
+      <h3>12店舗展開中</h3>
+      <p>北中南東各地均有分店，一致品質控管，隨時享用最道地的日式拉麵。</p>
+    </div>
+  </div>
+  <div class="locations">
+    <h3>📍 全台據點</h3>
+    <div class="location-grid">
+      <div class="location-item"><strong>台北本店</strong><span>大安區忠孝東路</span></div>
+      <div class="location-item"><strong>信義店</strong><span>信義區松壽路</span></div>
+      <div class="location-item"><strong>板橋店</strong><span>板橋區文化路</span></div>
+      <div class="location-item"><strong>台中店</strong><span>西屯區台灣大道</span></div>
+      <div class="location-item"><strong>台南店</strong><span>中西區民生路</span></div>
+      <div class="location-item"><strong>高雄店</strong><span>左營區博愛路</span></div>
+    </div>
+  </div>
+</section>
+<section>
+  <p class="section-tag">GALLERY</p>
+  <h2 class="section-title">一碗の芸術</h2>
+  <div class="gallery">
+    <img src="https://source.unsplash.com/featured/600x400/?ramen" alt="拉麵" loading="lazy">
+    <img src="https://source.unsplash.com/featured/600x400/?japanese-noodles" alt="日式麵條" loading="lazy">
+    <img src="https://source.unsplash.com/featured/600x400/?ramen-shop" alt="拉麵店" loading="lazy">
+  </div>
+</section>
+<footer>
+  <p>© 2025 味研 Ajiken · 日式拉麵連鎖</p>
+</footer>
+</body>
+</html>
